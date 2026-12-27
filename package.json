@@ -61,7 +61,7 @@
     "class-validator-jsonschema": "^5.0.1",
     "cron": "^3.2.1",
     "dayjs": "1.11.13",
-    "es-toolkit": "1.29.0",
+    "es-toolkit": "1.53.1",
     "mongoose": "8.8.4",
     "mongoose-paginate-v2": "1.8.5",
     "nanoid": "^5.0.9",
